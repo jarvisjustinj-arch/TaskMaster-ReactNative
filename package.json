@@ -1,0 +1,10 @@
+{
+  "name": "TaskMasterReactNative",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios"
+  }
+}
